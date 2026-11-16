@@ -8,6 +8,8 @@ Escopo desta entrega: **definição da linguagem, análise léxica e análise si
 
 A análise semântica, o interpretador, o painel web e o firmware do ESP32 estão no protótipo: [gl-dias/minec-irrigacao](https://github.com/gl-dias/minec-irrigacao).
 
+<p align="center"><img src="docs/prototipo-montado.png" alt="Protótipo montado: ESP32 e relé na protoboard, sensor de umidade no recipiente e bomba no copo d'água" width="360"></p>
+
 ## Sumário
 
 - [Exemplo rápido](#exemplo-rápido)
@@ -137,6 +139,7 @@ print(ast.print_tree())
     ├── artigo-minec.pdf          # Artigo do projeto
     ├── artigo-minec.tex          # Fonte em LaTeX do artigo
     ├── documentacao.md           # Especificação léxica e sintática completa
+    ├── prototipo-montado.png     # Foto do protótipo físico com o ESP32
     └── tabela-de-tokens.md       # Todos os tokens da linguagem
 ```
 
